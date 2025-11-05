@@ -1,0 +1,47 @@
+{
+  "name": "vms-nest-utils-document",
+  "version": "1.0.0",
+  "description": "Reusable UTILS built with NestJS, Prisma, Common.js, Moment for VMS frontends.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "lint": "eslint . --ext .ts",
+    "format": "prettier --write .",
+    "prepublishOnly": "npm run build"
+  },
+  "repository": "https://github.com/amithvarma2000/vms_nest_utils_document",
+  "bugs": "https://github.com/amithvarma2000/vms_nest_utils_document/issues",
+  "homepage": "https://github.com/amithvarma2000/vms_nest_utils_document#readme",
+  "keywords": ["nestjs", "moment", "utils", "typescript"],
+  "author": "AmithVarma",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+  ".": "./dist/index.js",
+  "./common_utils/*": "./dist/common_utils/*.js"
+  },
+  "typesVersions": {
+  "*": {
+    "common_utils/*": ["dist/common_utils/*.d.ts"]
+  }
+  },
+  "type": "module",
+  "dependencies": {
+    "@nestjs/common": "^10.0.0",
+    "moment": "^2.30.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.9",
+    "eslint": "^9.31.0",
+    "prettier": "^3.6.2",
+    "tsup": "^8.5.0",
+    "typescript": "^5.8.3"
+  }
+}
